@@ -1,6 +1,6 @@
-# Spam Email Classifier
+# Spam Email Detector
 
-A comprehensive machine learning project for detecting spam emails using multiple classification algorithms and advanced NLP techniques.
+A comprehensive machine learning project for detecting spam emails using multiple classification algorithms and Basic NLP techniques.
 
 ## Table of Contents
 
